@@ -1,10 +1,10 @@
 啪啪女永久域名
 
-**papanv.com**
+**papanv.com** 已经被墙
 
 啪啪女20184.3日更新最新备用域名
 
-****papa1.top  	**
+****papanv.pw  	**
 
 **papa2.top****
 
